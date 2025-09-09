@@ -33,8 +33,8 @@ Przeszedłem przez cały proces: od pobrania i wyczyszczenia danych, przez zapis
 
 1.  **Sklonuj repozytorium:**
     ```bash
-    git clone 
-    cd 
+    git clone https://github.com/MurmiToJa/ENEC.git
+    cd do folderu
     ```
 
 2.  **Stwórz i aktywuj wirtualne środowisko:**
@@ -61,3 +61,8 @@ Przeszedłem przez cały proces: od pobrania i wyczyszczenia danych, przez zapis
 
 5.  **Otwórz notebook:**
     Znajdź plik `.ipynb` w przeglądarce plików po lewej stronie i go otwórz. Komórki możesz odpalać za pomocą `Shift + Enter`.
+
+### Co dalej?
+*   Poprawa wykresów
+*   Dodanie więcej różnych pytań z zakresu planet itp
+*   Coś jeszcze się wymyśli
